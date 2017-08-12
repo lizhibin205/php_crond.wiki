@@ -1,6 +1,30 @@
 # API接口文档
 
 + 任务列表查询接口
+接口地址：http://yourhost/?c=status
+接口返回：
+```javascript
+{
+    "code": 200,
+    "msg": "done",
+    "data": {
+        "pid_file": "12115",
+        "task_list": {
+            "process_a": {
+                "daemon": "*/3 * * * * *",
+                "filename": "/usr/local/php_5.6.23/bin/php",
+                "params": [
+                    "/www/php_crond/examples"
+                ],
+                "single": true,
+                "standard_ouput": "/www/php_crond/logs/a.log",
+                "error_output": "/www/php_crond/logs/a.log"
+            }
+        }
+    }
+}
+```
+
 + 新增任务接口
 + 删除任务接口
 + 关闭php_crond
