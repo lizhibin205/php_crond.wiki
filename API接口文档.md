@@ -37,9 +37,22 @@
 
 接口返回：
 
+```javascript
+{"code":200,"msg":"done","data":{"msg":"signal USR2 sent!"}}
+```
 
 + 关闭php_crond
 
+
+接口地址：http://yourhost/?c=opt&a=shutdown
+
+请求方式：GET
+
+接口返回：
+
+```javascript
+{"code":200,"msg":"done","data":{"msg":"signal USR1 sent!"}}
+```
 
 + 新增任务接口
 + 删除任务接口
