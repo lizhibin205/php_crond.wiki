@@ -4,6 +4,8 @@
 
 接口地址：http://yourhost/?c=status
 
+请求方式：GET
+
 接口返回：
 
 ```javascript
