@@ -29,8 +29,17 @@
     }
 }
 ```
++ 重新加载任务列表
+
+接口地址：http://yourhost/?c=opt&a=reload
+
+请求方式：GET
+
+接口返回：
+
+
++ 关闭php_crond
+
 
 + 新增任务接口
 + 删除任务接口
-+ 关闭php_crond
-+ 重新加载任务列表
