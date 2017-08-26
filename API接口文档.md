@@ -62,11 +62,17 @@
 
 接口参数：
 task_name，添加的任务名称
+
 daemon，程序的执行时间配置
+
 filename，执行程序路径
+
 params，程序参数
+
 single，是否单任务，是为1，否则为0
+
 standard_ouput，标准输出路径
+
 error_output，错误输出路径
 
 接口返回：
