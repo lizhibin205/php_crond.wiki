@@ -55,4 +55,23 @@
 ```
 
 + 新增任务接口
+
+接口地址：http://yourhost/?c=opt&a=add
+
+请求方式：GET
+
+接口返回：
+```javascript
+{"code":200,"msg":"done","data":{"code":1,"msg":"add task[api_process] success!"}}
+```
+
 + 删除任务接口
+
+接口地址：http://yourhost/?c=opt&a=remove
+
+请求方式：GET
+
+接口返回：
+```javascript
+{"code":200,"msg":"done","data":null}
+```
