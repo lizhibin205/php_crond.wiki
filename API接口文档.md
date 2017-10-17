@@ -13,7 +13,7 @@
     "code": 200,
     "msg": "done",
     "data": {
-        "pid_file": "12115",
+        "pid": 12115,
         "task_list": {
             "process_a": {
                 "daemon": "*/3 * * * * *",
