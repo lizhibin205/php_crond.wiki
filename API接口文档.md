@@ -92,5 +92,5 @@ task_name，要删除的任务名称
 
 接口返回：
 ```javascript
-{"code":200,"msg":"done","data":null}
+{"code":200,"msg":"done","data":{"code":1,"msg":"remove task[api_process] success!"}}
 ```
