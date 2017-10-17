@@ -51,7 +51,7 @@
 接口返回：
 
 ```javascript
-{"code":200,"msg":"done","data":{"msg":"signal USR1 sent!"}}
+{"code":200,"msg":"done","data":{"code":1,"msg":"signal USR1 sent!"}}
 ```
 
 + 新增任务接口
