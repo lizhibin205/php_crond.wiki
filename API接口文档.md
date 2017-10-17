@@ -38,7 +38,7 @@
 接口返回：
 
 ```javascript
-{"code":200,"msg":"done","data":{"msg":"signal USR2 sent!"}}
+{"code":200,"msg":"done","data":{"code":1,"msg":"signal USR2 sent!"}}
 ```
 
 + 关闭php_crond
