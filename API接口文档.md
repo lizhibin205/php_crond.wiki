@@ -2,7 +2,7 @@
 
 + 任务列表查询接口
 
-接口地址：http://yourhost/?c=status
+接口地址：http://yourhost/
 
 请求方式：GET
 
@@ -10,47 +10,34 @@
 
 ```javascript
 {
-    "code": 200,
-    "msg": "done",
-    "data": {
-        "pid": 12115,
-        "task_list": {
-            "process_a": {
-                "daemon": "*/3 * * * * *",
-                "filename": "/usr/local/php_5.6.23/bin/php",
-                "params": [
-                    "/www/php_crond/examples"
-                ],
-                "single": true,
-                "standard_ouput": "/www/php_crond/logs/a.log",
-                "error_output": "/www/php_crond/logs/a.log"
-            }
-        }
-    }
+"code": 200,
+"message": "success",
+"data": {
+    "pid": 20972,
+    "status": "运行",
+    "running_task": [{
+        "pid": 20612,
+        "command": "sleep  15"
+    }]
 }
 ```
+
 + 重新加载任务列表
 
-接口地址：http://yourhost/?c=opt&a=reload
+接口地址：http://yourhost/?c=console&a=reloadTasks
 
 请求方式：GET
 
-接口返回：
+接口返回：无
 
-```javascript
-{"code":200,"msg":"done","data":{"code":1,"msg":"signal USR2 sent!"}}
-```
 
 + 关闭php_crond
 
 
-接口地址：http://yourhost/?c=opt&a=shutdown
+接口地址：http://yourhost/?c=console&a=shutdown
 
 请求方式：GET
 
-接口返回：
+接口返回：无
 
-```javascript
-{"code":200,"msg":"done","data":{"code":1,"msg":"signal USR1 sent!"}}
-```
 
